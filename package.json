@@ -18,7 +18,7 @@
 		"url": "https://github.com/Videobarista/companion-module-datasat-ap20-ap25/issues"
 	},
 	"dependencies": {
-		"@companion-module/base": "~1.14.1"
+		"@companion-module/base": "~1.15.1"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.8.0",
